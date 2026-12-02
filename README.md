@@ -1,5 +1,9 @@
 # Swedish accounting skills
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/erp-mafia/accounted-skills/version.svg)](https://yarkr.com/arks/erp-mafia/accounted-skills)
+<!-- yarkr:badges:end -->
+
 Agent skills for Swedish bookkeeping law, tax and reporting: reference knowledge an AI agent loads when the question comes up.
 They work in any agent that reads the Agent Skills format (Claude Code, Codex, Cursor, OpenClaw and others) and need no Accounted account.
 
@@ -12,6 +16,40 @@ npx skills add erp-mafia/accounted-skills -a codex             # into one agent:
 ```
 
 Or clone the repository: Claude Code loads `.claude/skills/` when you work inside the directory.
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/erp-mafia/accounted-skills) as the ark [erp-mafia/accounted-skills](https://yarkr.com/arks/erp-mafia/accounted-skills), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync erp-mafia/accounted-skills
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:erp-mafia/accounted-skills/accounted-start-company
+npx yarkr-cli add skill:erp-mafia/accounted-skills/bookkeep
+npx yarkr-cli add skill:erp-mafia/accounted-skills/check
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add erp-mafia/accounted-skills
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/erp-mafia/accounted-skills`.
+<!-- yarkr:install:end -->
 
 ## Skills
 
